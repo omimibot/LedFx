@@ -3,7 +3,7 @@ nothing marks as audio. UIs from 2.0.110 to 2.2.0-b16 send it."""
 
 import asyncio
 import struct
-from collections.abc import AsyncIterator, Iterator
+from collections.abc import AsyncGenerator, Iterator
 from contextlib import asynccontextmanager
 from types import SimpleNamespace
 from unittest.mock import MagicMock, patch
@@ -69,7 +69,7 @@ class Browser:
 
 
 @asynccontextmanager
-async def open_browser() -> AsyncIterator[Browser]:
+async def open_browser() -> AsyncGenerator[Browser, None]:
     core = SimpleNamespace(loop=asyncio.get_running_loop(), stopping=False)
     core.events = Events(core)
 

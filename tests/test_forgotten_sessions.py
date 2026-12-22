@@ -6,7 +6,7 @@ import asyncio
 import logging
 import threading
 import time
-from collections.abc import AsyncIterator, Callable, Iterator
+from collections.abc import AsyncGenerator, Callable, Iterator
 from concurrent.futures import ThreadPoolExecutor
 from contextlib import AsyncExitStack, asynccontextmanager
 from unittest.mock import patch
@@ -87,7 +87,7 @@ async def wait_until(condition: Callable[[], bool]) -> None:
 
 
 @asynccontextmanager
-async def streaming(device: Device[OutputT]) -> AsyncIterator[None]:
+async def streaming(device: Device[OutputT]) -> AsyncGenerator[None, None]:
     """Send device frames, as a virtual that runs does."""
 
     async def send_frames() -> None:
@@ -127,7 +127,7 @@ class ScriptedDevice:
 @asynccontextmanager
 async def watching(
     device: ScriptedDevice, *, check_period_s: float = SCRIPTED_CHECKS_S
-) -> AsyncIterator[None]:
+) -> AsyncGenerator[None, None]:
     with (
         patch("ledfx.devices.session_watch.CHECK_PERIOD_S", check_period_s),
         patch("ledfx.devices.session_watch.ASK_AGAIN_S", SCRIPTED_CHECKS_S),
@@ -271,7 +271,7 @@ async def test_a_stopped_watch_asks_no_more() -> None:
 @asynccontextmanager
 async def running_panel(
     model: str = "NL29", effect_status: int = 200
-) -> AsyncIterator[tuple[FakeNanoleaf, NanoleafDevice]]:
+) -> AsyncGenerator[tuple[FakeNanoleaf, NanoleafDevice], None]:
     """A panel that streams over UDP, and its device."""
     capture = CaptureNanoleafSenders()
     async with running_nanoleaf({"model": model}) as panel:
@@ -402,7 +402,7 @@ def twinkly(monkeypatch: pytest.MonkeyPatch) -> Iterator[FakeTwinkly]:
 
 
 @asynccontextmanager
-async def running_squares() -> AsyncIterator[TwinklySquaresDevice]:
+async def running_squares() -> AsyncGenerator[TwinklySquaresDevice, None]:
     config = TwinklySquaresDevice.Config.model_validate(
         {"name": "squares", "ip_address": "127.0.0.1", "panel_count": 1}
     )

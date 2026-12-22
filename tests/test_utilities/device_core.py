@@ -1,6 +1,6 @@
 """A fake core on the running loop with the real device and virtual managers."""
 
-from collections.abc import AsyncIterator
+from collections.abc import AsyncGenerator
 from contextlib import asynccontextmanager
 from unittest.mock import MagicMock
 
@@ -21,7 +21,7 @@ from tests.test_utilities.virtuals_core import (
 @asynccontextmanager
 async def core_with_devices(
     monkeypatch: pytest.MonkeyPatch, settings: dict[str, object] | None = None
-) -> AsyncIterator[MagicMock]:
+) -> AsyncGenerator[MagicMock, None]:
     """Devices can be added to it; its virtuals render nothing. Leaving the
     block shuts the devices down."""
     monkeypatch.setattr(Virtual, "draw_frame", no_render)

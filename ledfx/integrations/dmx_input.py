@@ -37,7 +37,7 @@ import random
 import socket
 import struct
 import time
-from collections.abc import Callable, Iterator, Mapping
+from collections.abc import Callable, Generator, Iterator, Mapping
 from contextlib import contextmanager
 from dataclasses import dataclass, field
 from typing import TYPE_CHECKING, Annotated, Literal, NamedTuple, Self
@@ -434,7 +434,7 @@ def compute_dmx_mapped(
 @contextmanager
 def telling_what_dmx_maps(
     ledfx: "LedFxCore", *, deleted: "DMXInput | None" = None
-) -> Iterator[None]:
+) -> Generator[None, None, None]:
     """Around a change to mappings or to the virtuals of venues: say which
     virtuals and venues the DMX input controls now, or not any more. deleted
     counts as there before the change."""

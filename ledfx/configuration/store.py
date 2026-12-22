@@ -11,7 +11,7 @@ import shutil
 import stat
 import tempfile
 import threading
-from collections.abc import AsyncIterator, Iterable, Iterator
+from collections.abc import AsyncGenerator, Generator, Iterable
 from pathlib import Path
 
 from ledfx.configuration.half_emoji import json_dump
@@ -556,7 +556,7 @@ class ConfigStore:
             return False
 
     @contextlib.asynccontextmanager
-    async def mutate(self) -> AsyncIterator[LedFxConfig]:
+    async def mutate(self) -> AsyncGenerator[LedFxConfig, None]:
         """For changes that await between read and write; saves on clean exit.
 
         Loop only: while the store's loop runs, entering it from another
@@ -568,7 +568,7 @@ class ConfigStore:
         self.request_save()
 
     @contextlib.contextmanager
-    def transaction(self, *, virtuals: Iterable[str]) -> Iterator[None]:
+    def transaction(self, *, virtuals: Iterable[str]) -> Generator[None, None, None]:
         """For changes to the named virtuals' stored entries that must land
         together: all of them or none.
 

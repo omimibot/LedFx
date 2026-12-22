@@ -3,7 +3,7 @@ import json
 import logging
 import random
 import socket
-from collections.abc import Callable, Iterator
+from collections.abc import Callable, Generator
 from contextlib import contextmanager
 from typing import (
     TYPE_CHECKING,
@@ -739,7 +739,7 @@ class MQTT_HASS(Integration):
             self.publish_light_state(virtual.id, client)
 
     @contextmanager
-    def _refusals(self, what: str) -> Iterator[None]:
+    def _refusals(self, what: str) -> Generator[None, None, None]:
         """Log a refused change instead of raising: safe mode quietly, a typed
         refusal as a warning. The rest of the with block is skipped. Parse an
         HA payload before entering it: a ValueError here is a bug, not a refusal."""

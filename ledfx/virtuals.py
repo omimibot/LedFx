@@ -2,7 +2,14 @@ import asyncio
 import logging
 import threading
 import time
-from collections.abc import Collection, Iterable, Iterator, Mapping, Sequence
+from collections.abc import (
+    Collection,
+    Generator,
+    Iterable,
+    Iterator,
+    Mapping,
+    Sequence,
+)
 from contextlib import contextmanager
 from dataclasses import dataclass, fields
 from functools import cached_property
@@ -4311,7 +4318,7 @@ class VirtualManager:
     @contextmanager
     def _making_way_for(
         self, virtual: Virtual, segments: Sequence[Segment]
-    ) -> Iterator[Sequence[Virtual]]:
+    ) -> Generator[Sequence[Virtual], None, None]:
         """Around a step that runs virtual on segments (starts it, or gives
         a running virtual new ones; pass no segments for a step that takes
         no pixels).
@@ -4483,7 +4490,7 @@ class VirtualManager:
         return {other.id for other in self.values() if other.is_device == device_id}
 
     @contextmanager
-    def turning_devices_off_afterwards(self) -> Iterator[None]:
+    def turning_devices_off_afterwards(self) -> Generator[None, None, None]:
         """Around steps that pause a virtual and run another on its pixels:
         the devices that no running virtual uses turn off after the last step,
         so one that changes hands stays on, and keeps its connection."""

@@ -3,7 +3,7 @@
 import socket
 import ssl
 import threading
-from collections.abc import Iterator
+from collections.abc import Generator
 from contextlib import contextmanager
 
 HEADERS = b"HTTP/1.1 200 OK\r\nContent-Type: image/png\r\n\r\n"
@@ -12,7 +12,7 @@ HEADERS = b"HTTP/1.1 200 OK\r\nContent-Type: image/png\r\n\r\n"
 @contextmanager
 def slow_server(
     first: bytes, drip: bytes = b"", tls: ssl.SSLContext | None = None
-) -> Iterator[int]:
+) -> Generator[int, None, None]:
     """Yields the port of a server that sends first, then drip every 50 ms,
     until the client hangs up. With tls it does so after a real handshake."""
     stopped = threading.Event()

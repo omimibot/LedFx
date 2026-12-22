@@ -5,7 +5,7 @@ import logging
 import math
 import threading
 import time
-from collections.abc import Iterator, Mapping
+from collections.abc import Generator, Mapping
 from contextlib import contextmanager
 from dataclasses import dataclass, field, replace
 from ipaddress import IPv4Address
@@ -373,7 +373,9 @@ class HueDevice(NetworkedDevice[HueOutput]):
 
     @contextmanager
     @override
-    def _config_update_context(self, changed: frozenset[str]) -> Iterator[None]:
+    def _config_update_context(
+        self, changed: frozenset[str]
+    ) -> Generator[None, None, None]:
         """A new bridge, username or zone name discovers the zone again
         before the next stream, and a new bridge or username drops the
         stored DTLS identity, which belongs to the old one."""

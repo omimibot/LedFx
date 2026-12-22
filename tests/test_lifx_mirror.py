@@ -14,7 +14,7 @@ deleted the DDP test jig and the Ceiling device that share that address.
 import asyncio
 import logging
 import time
-from collections.abc import Coroutine, Iterator
+from collections.abc import Coroutine, Generator, Iterator
 from contextlib import contextmanager
 from typing import TypeVar
 from unittest.mock import AsyncMock, MagicMock, patch
@@ -254,7 +254,7 @@ def test_a_mirror_runs_both_rings_in_the_same_direction():
 
 
 @contextmanager
-def a_mirror_and_an_animator(for_matrix: AsyncMock) -> Iterator[None]:
+def a_mirror_and_an_animator(for_matrix: AsyncMock) -> Generator[None, None, None]:
     """A FakeMirror on the network, whose Animator is for_matrix's."""
     with (
         a_mirror_on_the_network(),
