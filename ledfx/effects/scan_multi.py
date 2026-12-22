@@ -168,8 +168,8 @@ class ScanMultiAudioEffect(AudioReactiveEffect, GradientEffect):
         step_per_sec = self.pixel_count / 100.0 * self.config.speed
         base_step_size = self.passed * step_per_sec
 
-        scan_width_pixels = int(
-            max(1, int(self.pixel_count / 100.0 * self.config.scan_width))
+        scan_width_pixels = max(
+            1, int(self.pixel_count / 100.0 * self.config.scan_width)
         )
 
         self.pixels[0 : self.pixel_count] = 0  # get_pixels adds the background

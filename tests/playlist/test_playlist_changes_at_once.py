@@ -321,6 +321,23 @@ async def test_a_restore_follows_settings_that_changed_meanwhile(
     assert await player.seconds_left() == 160
 
 
+@pytest.mark.parametrize("effective_ms", [60_000.0, "60000", None])
+async def test_a_restore_plays_on_from_a_damaged_duration(
+    player: Player, effective_ms: float | str | None
+) -> None:
+    """The journal is JSON, and nothing checks this value when it is read."""
+    await player.play("s2")
+    checkpoint = player.manager.recovery_checkpoint()
+    checkpoint["effective_duration_ms"] = effective_ms
+    await player.manager.pause()
+    assert await player.manager.restore_checkpoint(checkpoint)
+    state = await player.state()
+    assert state["scene_id"] == "s2"
+    assert isinstance(state.get("effective_duration_ms", 0), int)
+    await asyncio.sleep(0)
+    assert await player.seconds_left() == 40
+
+
 @pytest.mark.parametrize(
     "refused",
     [

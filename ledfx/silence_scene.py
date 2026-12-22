@@ -538,7 +538,7 @@ class SilenceSceneController:
                 try:
                     self._restore_effect(VirtualIdStr(virtual_id), saved)
                     self._ledfx.virtuals.set_runtime_active(
-                        VirtualIdStr(virtual_id), bool(saved.get("active", True))
+                        VirtualIdStr(virtual_id), saved.get("active", True)
                     )
                 except EffectRejected as err:
                     _LOGGER.warning(
@@ -588,7 +588,7 @@ class SilenceSceneController:
                 config=config,
                 runs_unstored=saved.get("runs_unstored", False),
             ),
-            run=bool(saved.get("active", True)),
+            run=saved.get("active", True),
         )
 
     async def recover_startup(self) -> StartupRecoveryOutcome:

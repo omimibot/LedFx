@@ -299,7 +299,7 @@ class AudioService:
         if source is not None:
             source.handle_device_list_change_in_turn()
 
-    def select_device(self, index: int) -> None:
+    def select_device(self, index: float) -> None:
         """Choose the audio input device: store its index and name, switch
         the running source to it and save. Loop only.
 
@@ -340,7 +340,7 @@ class AudioService:
             self._core.events.fire_event(ResourceChangedEvent(resource, None))
 
     @staticmethod
-    def ensure_input_device(index: int, *, loc: tuple[str | int, ...] = ()) -> None:
+    def ensure_input_device(index: float, *, loc: tuple[str | int, ...] = ()) -> None:
         """Raise Invalid, at loc, when no input device has this index now."""
         if (
             isinstance(index, bool)

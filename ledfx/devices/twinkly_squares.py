@@ -92,7 +92,7 @@ class FrameSocket:
         self.destination = destination
         self._socket = socket.socket(socket.AF_INET, socket.SOCK_DGRAM)
 
-    def send(self, message: bytes) -> int:
+    def send(self, message: bytes | bytearray) -> int:
         return self._socket.sendto(message, (self.destination, FRAME_PORT))
 
     def close(self) -> None:

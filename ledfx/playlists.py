@@ -17,7 +17,7 @@ from contextlib import nullcontext
 from dataclasses import dataclass
 from typing import TypedDict
 
-from pydantic import ValidationError
+from pydantic import JsonValue, ValidationError
 
 from ledfx.configuration.fields import EnumSource, LiveIds, PlaylistIdStr, SceneIdStr
 from ledfx.configuration.models import (
@@ -42,20 +42,21 @@ from ledfx.ids import IdKind, new_id
 from ledfx.loop_thread import assert_loop_thread
 from ledfx.names import NAME_IN_BODY, ensure_unique_name, name_and_id
 from ledfx.playlist_order import order_after_change
+from ledfx.utils import finite_number
 
 _LOGGER = logging.getLogger(__name__)
 
 
 class PlaylistRecoveryCheckpoint(TypedDict, total=False):
     active: bool
-    paused: bool
+    paused: JsonValue  # not checked when a journal is read
     playlist_id: str
     index: int
     order: list[int]
     runtime_items: list[dict[str, object]]
     mode_override: PlaylistMode | None
     timing_override: dict[str, object] | None
-    effective_duration_ms: int | None
+    effective_duration_ms: JsonValue  # not checked when a journal is read
     remaining_ms: int | None
     remaining_for_order_pos: int
     playlist: dict[str, object]
@@ -266,7 +267,7 @@ class PlaylistManager:
         and timing. If `preserved` is provided, return that (used on resume).
         """
         if preserved is not None:
-            return int(preserved)
+            return preserved
         jitter = timing.get("jitter", {}) or {}
         jitter_enabled = bool(jitter.get("enabled", False))
         if jitter_enabled:
@@ -657,7 +658,7 @@ class PlaylistManager:
                     and self._remaining_for_order_pos == order_pos
                     and self._item_effective_duration_ms is not None
                 ):
-                    preserved = int(self._item_effective_duration_ms)
+                    preserved = self._item_effective_duration_ms
                 effective_duration_ms = self._sample_effective_duration(
                     base_duration_ms, timing, preserved
                 )
@@ -667,7 +668,7 @@ class PlaylistManager:
                     self._remaining_ms is not None
                     and self._remaining_for_order_pos == order_pos
                 ):
-                    sleep_ms = int(self._remaining_ms)
+                    sleep_ms = self._remaining_ms
                     # compute an adjusted start timestamp so elapsed calculation works
                     self._item_start_ts = time.monotonic() - (
                         (effective_duration_ms - sleep_ms) / 1000.0
@@ -1093,7 +1094,7 @@ class PlaylistManager:
         self._mode_override = checkpoint.get("mode_override")
         self._timing_override = checkpoint.get("timing_override")
         self._active_playlist_id = pid
-        self._active_index = max(0, int(checkpoint.get("index", 0)))
+        self._active_index = max(0, checkpoint.get("index", 0))
         order = checkpoint.get("order")
         if (
             isinstance(order, list)
@@ -1106,7 +1107,10 @@ class PlaylistManager:
         else:
             self._order = []
             self._ensure_order(self._playlists[pid], items)
-        self._item_effective_duration_ms = checkpoint.get("effective_duration_ms")
+        effective_ms = finite_number(checkpoint.get("effective_duration_ms"))
+        self._item_effective_duration_ms = (
+            None if effective_ms is None else int(effective_ms)
+        )
         self._remaining_ms = checkpoint.get("remaining_ms")
         self._remaining_for_order_pos = checkpoint.get("remaining_for_order_pos")
         self._paused = bool(checkpoint.get("paused", False))
@@ -1182,7 +1186,7 @@ class PlaylistManager:
         its scene begins."""
         position = self._active_index % len(self._order)
         if self._remaining_ms is not None and self._remaining_for_order_pos == position:
-            return int(self._remaining_ms)
+            return self._remaining_ms
         if self._item_start_ts and self._item_effective_duration_ms:
             elapsed_ms = int((time.monotonic() - self._item_start_ts) * 1000)
             return max(0, self._item_effective_duration_ms - elapsed_ms)

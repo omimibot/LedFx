@@ -1,6 +1,7 @@
 """Request bodies that are a form with a file: multipart/form-data."""
 
 from dataclasses import dataclass
+from typing import cast
 
 from aiohttp import BodyPartReader, web
 from aiohttp.http_exceptions import HttpProcessingError
@@ -56,8 +57,9 @@ async def read_form(
                 raise _refused_part(name, "Extra inputs are not permitted")
             if name in parts:
                 raise _refused_part(name, "Send this once")
-            # aiohttp refuses a part over client_max_size.
-            parts[name] = bytes(await part.read(decode=False))
+            # aiohttp refuses a part over client_max_size. It says that it returns
+            # bytes, but it is the bytearray it read into.
+            parts[name] = bytes(cast(bytearray, await part.read(decode=False)))
     except web.HTTPRequestEntityTooLarge:
         raise ProblemError(
             413,

@@ -400,7 +400,7 @@ class LedFxCore:
 
     def open_ui(self):
         # Check if we're binding to all adaptors
-        if str(self.config.host) == "0.0.0.0":
+        if self.config.host == "0.0.0.0":
             url = f"http://127.0.0.1:{self.port!s}"
         else:
             # If the user has specified an adaptor, launch its address

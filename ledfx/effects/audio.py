@@ -2507,10 +2507,10 @@ class AudioAnalysisSource(AudioInputSource):
             finder, "get_drop_start", None
         )  # not in every aubio-ledfx build
         return SongSection(
-            section=int(finder.get_section()),
+            section=finder.get_section(),
             intensity=float(finder.get_intensity()),
             riser=float(finder.get_riser()),
-            drop_start=bool(drop_start()) if drop_start is not None else False,
+            drop_start=drop_start() if drop_start is not None else False,
         )
 
     @cache  # noqa: B019
