@@ -9,6 +9,7 @@ the speed and never makes a jump.
 from abc import ABC, abstractmethod
 from collections.abc import Mapping
 from dataclasses import dataclass, field
+from typing import cast
 
 import numpy as np
 from pyfastnoiselite import pyfastnoiselite
@@ -128,7 +129,7 @@ class WavesDrawer(Drawer):
         height = _HALF + _HALF * np.cos((turns - np.float32(self.moved)) * _FULL_TURN)
         color = look_up(moment.colors(params.gradient), height)
         covers = _ONE - moment.per_pixel(params.depth) * (_ONE - height)
-        return _painted(params, moment, color, covers)
+        return _painted(params, moment, color, cast(Numbers, covers))
 
 
 @dataclass
@@ -294,7 +295,7 @@ def _stretched(numbers: Floats, length: int) -> Floats:
     left = np.minimum(places.astype(np.intp), count - 2)
     share = (places - left).astype(np.float32)
     first = numbers[:, left]
-    return first + (numbers[:, left + 1] - first) * share
+    return cast(Floats, first + (numbers[:, left + 1] - first) * share)
 
 
 @dataclass
@@ -332,7 +333,7 @@ class SpectrumDrawer(Drawer):
         rise = share_left(moment.passed, params.rise_ms)
         fall = share_left(moment.passed, params.fall_ms)
         left = np.where(heard > self.levels, np.float32(rise), np.float32(fall))
-        self.levels = heard + (self.levels - heard) * left
+        self.levels = cast(Floats, heard + (self.levels - heard) * left)
 
 
 def _as_many(spectrum: Floats, count: int) -> Floats:
@@ -382,7 +383,8 @@ class ShapeDrawer(Drawer):
                 ends = _inside(np.float32(radius) - length, radius, softness, pixel)
                 from_middle = np.abs(across * cos + down * sin)
                 radius = thickness / 2
-                covers = _inside(radius - from_middle, radius, softness, pixel) * ends
+                within = np.float32(radius) - from_middle
+                covers = _inside(within, radius, softness, pixel) * ends
                 return self._colored(params, moment, from_middle, radius, covers)
         covers = _inside(np.float32(radius) - from_middle, radius, softness, pixel)
         return self._colored(params, moment, from_middle, radius, covers)
@@ -421,7 +423,7 @@ class LayerDrawer(Drawer):
         if mask is not None:
             shown = mask.strength
             strength = strength * (_ONE - shown if params.invert_mask else shown)
-        return _laid_over(below, images["image"], strength, params.mode)
+        return _laid_over(below, images["image"], cast(Numbers, strength), params.mode)
 
 
 def _laid_over(
@@ -447,11 +449,12 @@ def _laid_over(
             mixed = np.maximum(under, color)
         case "multiply":
             mixed = under * (per_channel(_ONE - covers) + color)
+    mixed = cast(Floats, mixed)
     if below.covers is None:
         return Image(mixed)
     if mode == "add":  # both keep their light, so they cover as much as both do
         return Image(mixed, np.minimum(below.covers + covers, _ONE))
-    return Image(mixed, below.covers + covers * (_ONE - below.covers))
+    return Image(mixed, cast(Numbers, below.covers + covers * (_ONE - below.covers)))
 
 
 DRAWERS: Mapping[str, type[Drawer]] = {

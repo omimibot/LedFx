@@ -865,7 +865,7 @@ class TestApplyGradientToVirtuals:
     """Tests for apply_gradient_to_virtuals(), which goes through the manager."""
 
     def test_effect_updates_are_marked_automated(
-        self, service_v, ledfx_with_virtuals
+        self, service_v, ledfx_with_virtuals, monkeypatch: pytest.MonkeyPatch
     ) -> None:
         _start(ledfx_with_virtuals, BIRD, "gradient")
         service_v._state.current_gradient = GRADIENT
@@ -877,7 +877,7 @@ class TestApplyGradientToVirtuals:
             fire_event(event)
             fired.append(event)
 
-        events.fire_event = record_event
+        monkeypatch.setattr(events, "fire_event", record_event)
         ledfx_with_virtuals.events = events
 
         assert service_v.apply_gradient_to_virtuals() == 1
@@ -1387,7 +1387,7 @@ class TestApplyAlbumArtToVirtuals:
     """Tests for NowPlayingService._apply_album_art_to_virtuals()."""
 
     def test_effect_set_is_marked_automated(
-        self, service_v, ledfx_with_virtuals
+        self, service_v, ledfx_with_virtuals, monkeypatch: pytest.MonkeyPatch
     ) -> None:
         _enable(service_v, "album_art", [BIRD])
         _set_artwork_on_service(service_v)
@@ -1399,7 +1399,7 @@ class TestApplyAlbumArtToVirtuals:
             fire_event(event)
             fired.append(event)
 
-        events.fire_event = record_event
+        monkeypatch.setattr(events, "fire_event", record_event)
         ledfx_with_virtuals.events = events
 
         assert service_v._apply_album_art_to_virtuals() == 1

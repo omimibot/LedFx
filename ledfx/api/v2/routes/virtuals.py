@@ -90,7 +90,7 @@ async def update_virtual(
     """
     ensure_writable(ledfx)  # safe mode answers before a 404 or a 422
     update = body.apply(
-        VirtualUpdate.of(ledfx.virtuals.get_or_raise(virtual_id)),
+        VirtualUpdateView.of(ledfx.virtuals.get_or_raise(virtual_id)),
         view=VirtualUpdateView,
     )
     changed = {path[0] for path in body.changed}

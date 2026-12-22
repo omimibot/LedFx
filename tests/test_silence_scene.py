@@ -1260,6 +1260,7 @@ async def test_startup_recovery_clears_snapshot_after_restore(
 @pytest.mark.asyncio
 async def test_startup_recovery_waits_when_a_stop_began_during_the_read(
     controller_core: tuple[SimpleNamespace, Path],
+    monkeypatch: pytest.MonkeyPatch,
 ):
     core, journal_path = controller_core
     journal: SilenceRecoverySnapshot = {
@@ -1278,7 +1279,7 @@ async def test_startup_recovery_waits_when_a_stop_began_during_the_read(
         core.stopping = True  # SIGTERM while the journal was being read
         return snapshot
 
-    controller._read_journal = read_then_stop
+    monkeypatch.setattr(controller, "_read_journal", read_then_stop)
 
     assert await controller.recover_startup() is StartupRecoveryOutcome.RECOVERY_PENDING
     assert controller.state != "startup_recovery"

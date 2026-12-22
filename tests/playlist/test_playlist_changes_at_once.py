@@ -7,6 +7,7 @@ from types import SimpleNamespace
 
 import pytest
 
+from ledfx.configuration.models import PlaylistMode
 from ledfx.events import PlaylistStoppedEvent, ResourceChangedEvent
 from ledfx.playlists import (
     CheckpointRefused,
@@ -18,7 +19,7 @@ from tests.test_utilities.fake_ledfx import fake_ledfx
 pytestmark = pytest.mark.asyncio
 
 MINUTE = 60_000
-JITTER: dict[str, dict[str, object]] = {
+JITTER: dict[str, object] = {
     "jitter": {"enabled": True, "factor_min": 2, "factor_max": 2}
 }
 
@@ -51,8 +52,8 @@ class Player:
         self,
         scene_id: str,
         *,
-        mode: str | None = None,
-        timing: dict[str, dict[str, object]] | None = None,
+        mode: PlaylistMode | None = None,
+        timing: dict[str, object] | None = None,
     ) -> None:
         """Start, skip to scene_id, and let it play for 20 seconds."""
         await self.manager.start("a", mode=mode, timing=timing)

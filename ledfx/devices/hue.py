@@ -16,7 +16,7 @@ import numpy as np
 import requests
 from ledfx_senders import HueSender
 from numpy.typing import NDArray
-from pydantic import Field, StrictFloat, model_validator
+from pydantic import Field, JsonValue, StrictFloat, model_validator
 from pydantic.json_schema import SkipJsonSchema
 from typing_extensions import override
 
@@ -483,7 +483,7 @@ class HueDevice(NetworkedDevice[HueOutput]):
         username: str | None,
         method: str,
         endpoint: str,
-        data: dict[str, object] | None = None,
+        data: dict[str, JsonValue] | None = None,
     ) -> tuple[object, Mapping[str, str]]:
         # Preserve Hue's existing certificate policy, with bounded HTTPS only.
         host = f"[{bridge}]" if ":" in bridge and not bridge.startswith("[") else bridge
@@ -836,7 +836,7 @@ class HueDevice(NetworkedDevice[HueOutput]):
         settings: HueControlSettings,
         method: str,
         endpoint: str,
-        data: dict[str, object] | None = None,
+        data: dict[str, JsonValue] | None = None,
     ) -> tuple[object, Mapping[str, str]]:
         return self._https_request(
             settings.bridge, settings.username, method, endpoint, data

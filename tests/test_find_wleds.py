@@ -3,7 +3,7 @@
 import asyncio
 import logging
 import threading
-from collections.abc import AsyncIterator
+from collections.abc import AsyncIterator, Iterator
 from concurrent.futures import Executor, ThreadPoolExecutor
 from dataclasses import replace
 from ipaddress import IPv4Address, IPv6Address
@@ -164,7 +164,7 @@ async def test_a_wled_seen_under_two_service_names_is_listed_once(
 async def test_a_wled_whose_name_resolves_only_once_is_listed_once(
     core: MagicMock, monkeypatch: pytest.MonkeyPatch
 ) -> None:
-    lookups = iter([{"wled-kitchen.local": "127.0.0.2"}, {}])
+    lookups: Iterator[dict[str, str]] = iter([{"wled-kitchen.local": "127.0.0.2"}, {}])
 
     async def look_up(host: str, executor: Executor | None) -> IPv4Address:
         address = next(lookups).get(host)

@@ -1,3 +1,4 @@
+import builtins
 import csv
 import datetime
 import importlib
@@ -33,7 +34,7 @@ from platform import (
 )
 
 # from asyncio import coroutines, ensure_future
-from typing import TYPE_CHECKING, ClassVar, Generic, TypeVar
+from typing import TYPE_CHECKING, ClassVar, Generic, TypeVar, cast
 
 import aiohttp
 import numpy as np
@@ -485,6 +486,11 @@ def pixel_range_problem(
     return None
 
 
+# The kind of object a registry or a RegistryLoader holds: a Device, an Effect and
+# so on.
+RegistryObject = TypeVar("RegistryObject", bound="BaseRegistry")
+
+
 class BaseRegistry(ABC):
     """
     Base registry class used for effects and devices. This maintains a
@@ -496,8 +502,12 @@ class BaseRegistry(ABC):
         @Effect.no_registration
     """
 
+    # By module name, one for each kind (_registry of Device, of Effect ...).
+    # builtins.type, since "type" in this class is the property below.
+    _registry: ClassVar[dict[str, "builtins.type[BaseRegistry]"]]
+
     @classmethod
-    def config_model(cls) -> "type[PluginConfig]":
+    def config_model(cls) -> "builtins.type[PluginConfig]":
         """The pydantic model for this class's config (its declared ``Config``)."""
         model = getattr(cls, "Config", None)
         if model is None:
@@ -536,10 +546,13 @@ class BaseRegistry(ABC):
         return cls
 
     @classmethod
-    def registry(self):
+    def registry(
+        cls: "builtins.type[RegistryObject]",
+    ) -> "dict[str, builtins.type[RegistryObject]]":
         """Returns all the subclasses in the registry"""
 
-        return self._registry
+        # Each kind has a registry of its own: Device's holds devices only.
+        return cast("dict[str, builtins.type[RegistryObject]]", cls._registry)
 
     @property
     def id(self) -> str:
@@ -555,10 +568,6 @@ class BaseRegistry(ABC):
         """Give a new object its id and its type."""
         self._id = id
         self._type = type
-
-
-# The kind of object a RegistryLoader holds: a Device, an Effect and so on.
-RegistryObject = TypeVar("RegistryObject", bound=BaseRegistry)
 
 
 class RegistryLoader(Generic[RegistryObject]):

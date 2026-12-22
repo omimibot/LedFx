@@ -23,6 +23,7 @@ from ledfx.configuration.fields import EnumSource, LiveIds, PlaylistIdStr, Scene
 from ledfx.configuration.models import (
     Playlist,
     PlaylistItem,
+    PlaylistMode,
     PlaylistTiming,
     replace_model,
 )
@@ -52,7 +53,7 @@ class PlaylistRecoveryCheckpoint(TypedDict, total=False):
     index: int
     order: list[int]
     runtime_items: list[dict[str, object]]
-    mode_override: str | None
+    mode_override: PlaylistMode | None
     timing_override: dict[str, object] | None
     effective_duration_ms: int | None
     remaining_ms: int | None
@@ -67,7 +68,7 @@ class PlayerState:
 
     playlist_id: str
     paused: bool
-    mode: str
+    mode: PlaylistMode
     timing: PlaylistTiming
     order: list[int]  # the index in the list of each item, as this round plays them
     scene_ids: list[str]  # in that order
@@ -123,7 +124,7 @@ class PlaylistManager:
         # which order-position the remaining_ms corresponds to
         self._remaining_for_order_pos: int | None = None
         # runtime-only mode override applied when starting a playlist (None = use configured)
-        self._mode_override: str | None = None
+        self._mode_override: PlaylistMode | None = None
         # runtime-only timing override applied when starting a playlist
         self._timing_override: dict | None = None
         # runtime-resolved items list (for dynamic "all scenes" playlists with empty items)
@@ -172,7 +173,7 @@ class PlaylistManager:
             )
         )
 
-    def _effective_mode(self, playlist: dict | None) -> str:
+    def _effective_mode(self, playlist: dict | None) -> PlaylistMode:
         """Return the effective playback mode for a playlist, honoring
         a runtime override when present.
         """
@@ -186,7 +187,7 @@ class PlaylistManager:
         self,
         playlist: dict | None,
         items: list,
-        desired_mode: str | None = None,
+        desired_mode: PlaylistMode | None = None,
     ) -> None:
         """Ensure self._order is a concrete permutation matching the
         provided items. If the order is missing or its length doesn't
@@ -763,7 +764,7 @@ class PlaylistManager:
     async def start_or_raise(
         self,
         playlist_id: str,
-        mode: str | None = None,
+        mode: PlaylistMode | None = None,
         timing: PlaylistTiming | None = None,
     ) -> None:
         """start(), for a caller that is to say why a playlist can't start.
@@ -784,7 +785,10 @@ class PlaylistManager:
             raise Conflict("The playlist or its scenes were deleted as it started")
 
     async def start(
-        self, pid: str, mode: str | None = None, timing: dict | None = None
+        self,
+        pid: str,
+        mode: PlaylistMode | None = None,
+        timing: dict[str, object] | None = None,
     ) -> bool:
         """Start a playlist by id. Stops any current playlist.
 
@@ -802,7 +806,7 @@ class PlaylistManager:
             return await self._start(pid, mode, timing)
 
     async def _start(
-        self, pid: str, mode: str | None, timing: dict[str, object] | None
+        self, pid: str, mode: PlaylistMode | None, timing: dict[str, object] | None
     ) -> bool:
         """start, for a caller that holds the lock."""
         if pid not in self._playlists:
