@@ -379,13 +379,6 @@
       "severity": "error"
     },
     {
-      "column": 24,
-      "path": "ledfx/api/log.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
-      "severity": "error"
-    },
-    {
       "column": 29,
       "path": "ledfx/api/origin_policy.py",
       "name": "implicit-any-parameter",
@@ -540,13 +533,6 @@
       "severity": "error"
     },
     {
-      "column": 29,
-      "path": "ledfx/api/websocket.py",
-      "name": "implicit-any-attribute",
-      "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
-      "severity": "error"
-    },
-    {
       "column": 26,
       "path": "ledfx/api/websocket.py",
       "name": "implicit-any-attribute",
@@ -572,13 +558,6 @@
       "path": "ledfx/api/websocket.py",
       "name": "implicit-any-attribute",
       "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
-      "severity": "error"
-    },
-    {
-      "column": 20,
-      "path": "ledfx/api/websocket.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`send` is missing an annotation for parameter `message`",
       "severity": "error"
     },
     {
@@ -589,7 +568,14 @@
       "severity": "error"
     },
     {
-      "column": 48,
+      "column": 39,
+      "path": "ledfx/api/websocket.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`set_client_info_handler` is missing an annotation for parameter `message`",
+      "severity": "error"
+    },
+    {
+      "column": 42,
       "path": "ledfx/api/websocket.py",
       "name": "implicit-any-parameter",
       "concise_description": "`update_client_info_handler` is missing an annotation for parameter `message`",
@@ -624,24 +610,10 @@
       "severity": "error"
     },
     {
-      "column": 39,
+      "column": 33,
       "path": "ledfx/api/websocket.py",
       "name": "implicit-any-parameter",
       "concise_description": "`broadcast_handler` is missing an annotation for parameter `message`",
-      "severity": "error"
-    },
-    {
-      "column": 39,
-      "path": "ledfx/api/websocket.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`subscribe_event_handler` is missing an annotation for parameter `message`",
-      "severity": "error"
-    },
-    {
-      "column": 41,
-      "path": "ledfx/api/websocket.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`unsubscribe_event_handler` is missing an annotation for parameter `message`",
       "severity": "error"
     },
     {
@@ -705,13 +677,6 @@
       "path": "ledfx/api/websocket.py",
       "name": "implicit-any-attribute",
       "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
-      "severity": "error"
-    },
-    {
-      "column": 20,
-      "path": "ledfx/api/websocket.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`data` is missing an annotation for parameter `x`",
       "severity": "error"
     },
     {
@@ -834,20 +799,6 @@
       "severity": "error"
     },
     {
-      "column": 21,
-      "path": "ledfx/color.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_KT` for generic class `dict[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
-      "column": 21,
-      "path": "ledfx/color.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_VT` for generic class `dict[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
       "column": 9,
       "path": "ledfx/core.py",
       "name": "implicit-any-parameter",
@@ -887,13 +838,6 @@
       "path": "ledfx/core.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `ci_testing`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/core.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `generate_typescript_types`",
       "severity": "error"
     },
     {
@@ -1032,13 +976,6 @@
     {
       "column": 24,
       "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "ledfx/devices/__init__.py",
       "name": "implicit-any-attribute",
       "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
       "severity": "error"
@@ -1058,59 +995,10 @@
       "severity": "error"
     },
     {
-      "column": 41,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`update_pixels` is missing an annotation for parameter `data`",
-      "severity": "error"
-    },
-    {
       "column": 38,
       "path": "ledfx/devices/__init__.py",
       "name": "implicit-any-parameter",
       "concise_description": "`clear_virtual_segments` is missing an annotation for parameter `virtual_id`",
-      "severity": "error"
-    },
-    {
-      "column": 44,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_cleanup_virtual_from_scenes` is missing an annotation for parameter `virtual_id`",
-      "severity": "error"
-    },
-    {
-      "column": 33,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`sub_v` is missing an annotation for parameter `segs`",
-      "severity": "error"
-    },
-    {
-      "column": 39,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`sub_v` is missing an annotation for parameter `rows`",
-      "severity": "error"
-    },
-    {
-      "column": 37,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`resolve_address` is missing an annotation for parameter `success_callback`",
-      "severity": "error"
-    },
-    {
-      "column": 33,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`activate` is missing an annotation for parameter `kwargs`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "ledfx/devices/__init__.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
       "severity": "error"
     },
     {
@@ -1590,27 +1478,6 @@
       "severity": "error"
     },
     {
-      "column": 21,
-      "path": "ledfx/devices/launchpad_lib.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`flush` is missing an annotation for parameter `data`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/devices/launchpad_lib.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`flush` is missing an annotation for parameter `alpha`",
-      "severity": "error"
-    },
-    {
-      "column": 34,
-      "path": "ledfx/devices/launchpad_lib.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`flush` is missing an annotation for parameter `diag`",
-      "severity": "error"
-    },
-    {
       "column": 20,
       "path": "ledfx/devices/launchpad_lib.py",
       "name": "implicit-any-parameter",
@@ -1776,13 +1643,6 @@
       "path": "ledfx/devices/launchpad_lib.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `LaunchpadMk2.ButtonStateXY` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/devices/launchpad_lib.py",
-      "name": "bad-override",
-      "concise_description": "Class member `LaunchpadMk2.flush` overrides parent class `LaunchpadPro` in an inconsistent manner",
       "severity": "error"
     },
     {
@@ -2145,13 +2005,6 @@
     {
       "column": 9,
       "path": "ledfx/devices/launchpad_lib.py",
-      "name": "bad-override",
-      "concise_description": "Class member `LaunchpadLPX.flush` overrides parent class `LaunchpadPro` in an inconsistent manner",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/devices/launchpad_lib.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `LaunchpadLPX.flush` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
@@ -2467,13 +2320,6 @@
     {
       "column": 9,
       "path": "ledfx/devices/launchpad_lib.py",
-      "name": "bad-override",
-      "concise_description": "Class member `LaunchpadS.flush` overrides parent class `LaunchpadPro` in an inconsistent manner",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/devices/launchpad_lib.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `LaunchpadS.flush` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
@@ -2574,20 +2420,6 @@
       "path": "ledfx/devices/twinkly_squares.py",
       "name": "implicit-any-parameter",
       "concise_description": "`config_updated` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/devices/twinkly_squares.py",
-      "name": "missing-override-decorator",
-      "concise_description": "Class member `TwinklySquaresDevice.activate` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/devices/twinkly_squares.py",
-      "name": "missing-override-decorator",
-      "concise_description": "Class member `TwinklySquaresDevice.deactivate` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -2836,6 +2668,13 @@
       "severity": "error"
     },
     {
+      "column": 20,
+      "path": "ledfx/effects/audio.py",
+      "name": "implicit-any-empty-container",
+      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
+      "severity": "error"
+    },
+    {
       "column": 14,
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-attribute",
@@ -2857,13 +2696,6 @@
       "severity": "error"
     },
     {
-      "column": 14,
-      "path": "ledfx/effects/audio.py",
-      "name": "implicit-any-attribute",
-      "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
-      "severity": "error"
-    },
-    {
       "column": 20,
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-attribute",
@@ -2875,6 +2707,13 @@
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-attribute",
       "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
+      "severity": "error"
+    },
+    {
+      "column": 29,
+      "path": "ledfx/effects/audio.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`_set_config` is missing an annotation for parameter `changes`",
       "severity": "error"
     },
     {
@@ -2913,13 +2752,6 @@
       "severity": "error"
     },
     {
-      "column": 28,
-      "path": "ledfx/effects/audio.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`shutdown_event` is missing an annotation for parameter `e`",
-      "severity": "error"
-    },
-    {
       "column": 29,
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-parameter",
@@ -2948,20 +2780,6 @@
       "severity": "error"
     },
     {
-      "column": 29,
-      "path": "ledfx/effects/audio.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`try_open_device` is missing an annotation for parameter `dev_idx`",
-      "severity": "error"
-    },
-    {
-      "column": 38,
-      "path": "ledfx/effects/audio.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`try_open_device` is missing an annotation for parameter `reinit`",
-      "severity": "error"
-    },
-    {
       "column": 25,
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-parameter",
@@ -2973,6 +2791,13 @@
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-parameter",
       "concise_description": "`unsubscribe` is missing an annotation for parameter `callback`",
+      "severity": "error"
+    },
+    {
+      "column": 37,
+      "path": "ledfx/effects/audio.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`update_config_in_turn` is missing an annotation for parameter `config`",
       "severity": "error"
     },
     {
@@ -3006,13 +2831,6 @@
     {
       "column": 28,
       "path": "ledfx/effects/audio.py",
-      "name": "missing-attribute",
-      "concise_description": "No attribute `db_spl` in module `aubio`",
-      "severity": "error"
-    },
-    {
-      "column": 28,
-      "path": "ledfx/effects/audio.py",
       "name": "implicit-any-parameter",
       "concise_description": "`audio_sample` is missing an annotation for parameter `raw`",
       "severity": "error"
@@ -3036,27 +2854,6 @@
       "path": "ledfx/effects/audio.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "ledfx/effects/audio.py",
-      "name": "missing-attribute",
-      "concise_description": "No attribute `tempo` in module `aubio`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "ledfx/effects/audio.py",
-      "name": "missing-attribute",
-      "concise_description": "No attribute `onset` in module `aubio`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "ledfx/effects/audio.py",
-      "name": "missing-attribute",
-      "concise_description": "No attribute `pitch` in module `aubio`",
       "severity": "error"
     },
     {
@@ -3207,13 +3004,6 @@
       "severity": "error"
     },
     {
-      "column": 21,
-      "path": "ledfx/effects/audio.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `melbanks`",
-      "severity": "error"
-    },
-    {
       "column": 25,
       "path": "ledfx/effects/audio.py",
       "name": "missing-attribute",
@@ -3221,14 +3011,7 @@
       "severity": "error"
     },
     {
-      "column": 17,
-      "path": "ledfx/effects/audio.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `melbanks`",
-      "severity": "error"
-    },
-    {
-      "column": 21,
+      "column": 23,
       "path": "ledfx/effects/audio.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `melbanks`",
@@ -3795,6 +3578,13 @@
       "severity": "error"
     },
     {
+      "column": 21,
+      "path": "ledfx/effects/blender.py",
+      "name": "missing-attribute",
+      "concise_description": "Object of class `NoneType` has no attribute `name`",
+      "severity": "error"
+    },
+    {
       "column": 50,
       "path": "ledfx/effects/blender.py",
       "name": "implicit-any-lambda",
@@ -3931,6 +3721,13 @@
       "column": 9,
       "path": "ledfx/effects/clone.py",
       "name": "missing-override-decorator",
+      "concise_description": "Class member `Clone.deactivate` overrides a member in a parent class but is missing an `@override` decorator",
+      "severity": "error"
+    },
+    {
+      "column": 9,
+      "path": "ledfx/effects/clone.py",
+      "name": "missing-override-decorator",
       "concise_description": "Class member `Clone.config_updated` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
@@ -3966,7 +3763,7 @@
       "column": 19,
       "path": "ledfx/effects/concentric.py",
       "name": "bad-assignment",
-      "concise_description": "`tuple[*tuple[str, ...], Literal['gradient_roll'], Literal['background_color'], Literal['background_brightness'], Literal['test']]` is not assignable to attribute `HIDDEN_KEYS` with type `list[str]`",
+      "concise_description": "`tuple[*tuple[str, ...], Literal['gradient_roll'], Literal['gradient_roll_bass'], Literal['background_color'], Literal['background_brightness'], Literal['test']]` is not assignable to attribute `HIDDEN_KEYS` with type `list[str]`",
       "severity": "error"
     },
     {
@@ -4037,13 +3834,6 @@
       "path": "ledfx/effects/crawler.py",
       "name": "implicit-any-parameter",
       "concise_description": "`on_activate` is missing an annotation for parameter `pixel_count`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/effects/crawler.py",
-      "name": "missing-override-decorator",
-      "concise_description": "Class member `Crawler.config_updated` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -5170,13 +4960,6 @@
       "column": 9,
       "path": "ledfx/effects/glitch.py",
       "name": "missing-override-decorator",
-      "concise_description": "Class member `Glitch.config_updated` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/effects/glitch.py",
-      "name": "missing-override-decorator",
       "concise_description": "Class member `Glitch.audio_data_updated` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
@@ -5647,13 +5430,6 @@
       "path": "ledfx/effects/keybeat2d.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/effects/keybeat2d.py",
-      "name": "missing-override-decorator",
-      "concise_description": "Class member `Keybeat2d.deactivate` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -6213,13 +5989,6 @@
       "column": 24,
       "path": "ledfx/effects/melbank.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`__call__` is missing an annotation for parameter `frequency_domain`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "ledfx/effects/melbank.py",
-      "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
       "severity": "error"
     },
@@ -6263,13 +6032,6 @@
       "path": "ledfx/effects/melt.py",
       "name": "implicit-any-parameter",
       "concise_description": "`on_activate` is missing an annotation for parameter `pixel_count`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/effects/melt.py",
-      "name": "missing-override-decorator",
-      "concise_description": "Class member `Melt.config_updated` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -6445,20 +6207,6 @@
       "path": "ledfx/effects/metro.py",
       "name": "implicit-any-parameter",
       "concise_description": "`config_updated` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 25,
-      "path": "ledfx/effects/metro.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
-      "severity": "error"
-    },
-    {
-      "column": 25,
-      "path": "ledfx/effects/metro.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
       "severity": "error"
     },
     {
@@ -7004,7 +6752,7 @@
       "column": 21,
       "path": "ledfx/effects/pixels.py",
       "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `id`",
+      "concise_description": "Object of class `NoneType` has no attribute `log_name`",
       "severity": "error"
     },
     {
@@ -7498,13 +7246,6 @@
       "severity": "error"
     },
     {
-      "column": 33,
-      "path": "ledfx/effects/real_strobe.py",
-      "name": "bad-assignment",
-      "concise_description": "`Queue[@_]` is not assignable to attribute `onsets_queue` with type `Never`",
-      "severity": "error"
-    },
-    {
       "column": 9,
       "path": "ledfx/effects/real_strobe.py",
       "name": "missing-override-decorator",
@@ -7684,13 +7425,6 @@
       "path": "ledfx/effects/scan_and_flare.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `ScanAndFlareAudioEffect.render` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 17,
-      "path": "ledfx/effects/scan_and_flare.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
       "severity": "error"
     },
     {
@@ -7935,42 +7669,42 @@
       "column": 9,
       "path": "ledfx/effects/scroll_plus.py",
       "name": "unsupported-operation",
-      "concise_description": "`*=` is not supported between `None` and `int`",
+      "concise_description": "`*=` is not supported between `None` and `float`",
       "severity": "error"
     },
     {
       "column": 13,
       "path": "ledfx/effects/scroll_plus.py",
       "name": "unsupported-operation",
-      "concise_description": "Cannot set item in `int`",
+      "concise_description": "Cannot set item in `float`",
       "severity": "error"
     },
     {
       "column": 13,
       "path": "ledfx/effects/scroll_plus.py",
       "name": "bad-index",
-      "concise_description": "Cannot index into `int`",
+      "concise_description": "Cannot index into `float`",
       "severity": "error"
     },
     {
       "column": 13,
       "path": "ledfx/effects/scroll_plus.py",
       "name": "unsupported-operation",
-      "concise_description": "Cannot set item in `int`",
+      "concise_description": "Cannot set item in `float`",
       "severity": "error"
     },
     {
       "column": 13,
       "path": "ledfx/effects/scroll_plus.py",
       "name": "bad-index",
-      "concise_description": "Cannot index into `int`",
+      "concise_description": "Cannot index into `float`",
       "severity": "error"
     },
     {
       "column": 13,
       "path": "ledfx/effects/scroll_plus.py",
       "name": "unsupported-operation",
-      "concise_description": "Cannot set item in `int`",
+      "concise_description": "Cannot set item in `float`",
       "severity": "error"
     },
     {
@@ -8212,17 +7946,17 @@
       "severity": "error"
     },
     {
+      "column": 9,
+      "path": "ledfx/effects/soap2d.py",
+      "name": "unsupported-operation",
+      "concise_description": "`+=` is not supported between `None` and `float`",
+      "severity": "error"
+    },
+    {
       "column": 23,
       "path": "ledfx/effects/soap2d.py",
       "name": "unsupported-operation",
       "concise_description": "`*` is not supported between `None` and `float`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/effects/soap2d.py",
-      "name": "unsupported-operation",
-      "concise_description": "Cannot set item in `None`",
       "severity": "error"
     },
     {
@@ -8569,6 +8303,13 @@
       "severity": "error"
     },
     {
+      "column": 9,
+      "path": "ledfx/effects/temporal.py",
+      "name": "missing-override-decorator",
+      "concise_description": "Class member `TemporalEffect.steps_passed` overrides a member in a parent class but is missing an `@override` decorator",
+      "severity": "error"
+    },
+    {
       "column": 27,
       "path": "ledfx/effects/temporal.py",
       "name": "implicit-any-parameter",
@@ -8712,7 +8453,7 @@
       "column": 32,
       "path": "ledfx/effects/twod.py",
       "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `_config`",
+      "concise_description": "Object of class `NoneType` has no attribute `config`",
       "severity": "error"
     },
     {
@@ -8755,13 +8496,6 @@
       "path": "ledfx/effects/twod.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `Twod.render` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "ledfx/effects/utils/logsec_helper.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `fps`",
       "severity": "error"
     },
     {
@@ -9297,38 +9031,10 @@
       "severity": "error"
     },
     {
-      "column": 51,
-      "path": "ledfx/effects/water.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
-      "severity": "error"
-    },
-    {
-      "column": 53,
-      "path": "ledfx/effects/water.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
-      "severity": "error"
-    },
-    {
-      "column": 47,
-      "path": "ledfx/effects/water.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
-      "severity": "error"
-    },
-    {
       "column": 9,
       "path": "ledfx/effects/water.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `Water.render_hsv` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 19,
-      "path": "ledfx/effects/water.py",
-      "name": "unsupported-operation",
-      "concise_description": "`None` is not subscriptable",
       "severity": "error"
     },
     {
@@ -10004,6 +9710,13 @@
       "severity": "error"
     },
     {
+      "column": 15,
+      "path": "ledfx/integrations/mqtt.py",
+      "name": "missing-override-decorator",
+      "concise_description": "Class member `MQTT.disconnect` overrides a member in a parent class but is missing an `@override` decorator",
+      "severity": "error"
+    },
+    {
       "column": 24,
       "path": "ledfx/integrations/mqtt_hass.py",
       "name": "implicit-any-parameter",
@@ -10046,20 +9759,6 @@
       "severity": "error"
     },
     {
-      "column": 38,
-      "path": "ledfx/integrations/mqtt_hass.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`publish_virtual_paused` is missing an annotation for parameter `virtual_id`",
-      "severity": "error"
-    },
-    {
-      "column": 50,
-      "path": "ledfx/integrations/mqtt_hass.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`publish_virtual_paused` is missing an annotation for parameter `client`",
-      "severity": "error"
-    },
-    {
       "column": 43,
       "path": "ledfx/integrations/mqtt_hass.py",
       "name": "implicit-any-parameter",
@@ -10071,20 +9770,6 @@
       "path": "ledfx/integrations/mqtt_hass.py",
       "name": "implicit-any-parameter",
       "concise_description": "`publish_audio_input_changed` is missing an annotation for parameter `event`",
-      "severity": "error"
-    },
-    {
-      "column": 34,
-      "path": "ledfx/integrations/mqtt_hass.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`on_connect` is missing an annotation for parameter `userdata`",
-      "severity": "error"
-    },
-    {
-      "column": 51,
-      "path": "ledfx/integrations/mqtt_hass.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`on_connect` is missing an annotation for parameter `rc`",
       "severity": "error"
     },
     {
@@ -10116,17 +9801,17 @@
       "severity": "error"
     },
     {
-      "column": 24,
+      "column": 15,
       "path": "ledfx/integrations/mqtt_hass.py",
-      "name": "implicit-any-lambda",
-      "concise_description": "Type of lambda parameter `event` is unknown",
+      "name": "missing-override-decorator",
+      "concise_description": "Class member `MQTT_HASS.on_delete` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
-      "column": 34,
+      "column": 15,
       "path": "ledfx/integrations/mqtt_hass.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`on_message` is missing an annotation for parameter `userdata`",
+      "name": "missing-override-decorator",
+      "concise_description": "Class member `MQTT_HASS.disconnect` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -10196,20 +9881,6 @@
       "column": 28,
       "path": "ledfx/integrations/qlc.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`event_exists` is missing an annotation for parameter `event_type`",
-      "severity": "error"
-    },
-    {
-      "column": 40,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`event_exists` is missing an annotation for parameter `event_filter`",
-      "severity": "error"
-    },
-    {
-      "column": 28,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
       "concise_description": "`create_event` is missing an annotation for parameter `event_type`",
       "severity": "error"
     },
@@ -10246,20 +9917,6 @@
       "path": "ledfx/integrations/qlc.py",
       "name": "implicit-any-parameter",
       "concise_description": "`delete_event` is missing an annotation for parameter `event_filter`",
-      "severity": "error"
-    },
-    {
-      "column": 28,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`toggle_event` is missing an annotation for parameter `event_type`",
-      "severity": "error"
-    },
-    {
-      "column": 40,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`toggle_event` is missing an annotation for parameter `event_filter`",
       "severity": "error"
     },
     {
@@ -10340,17 +9997,17 @@
       "severity": "error"
     },
     {
-      "column": 24,
+      "column": 15,
       "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `url`",
+      "name": "missing-override-decorator",
+      "concise_description": "Class member `QLC.deactivate` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
-      "column": 29,
+      "column": 15,
       "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `domain`",
+      "name": "missing-override-decorator",
+      "concise_description": "Class member `QLC.on_delete` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -10361,31 +10018,10 @@
       "severity": "error"
     },
     {
-      "column": 27,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`begin` is missing an annotation for parameter `callback`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`query` is missing an annotation for parameter `message`",
-      "severity": "error"
-    },
-    {
       "column": 26,
       "path": "ledfx/integrations/qlc.py",
       "name": "implicit-any-parameter",
       "concise_description": "`send` is missing an annotation for parameter `message`",
-      "severity": "error"
-    },
-    {
-      "column": 26,
-      "path": "ledfx/integrations/qlc.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`read` is missing an annotation for parameter `callback`",
       "severity": "error"
     },
     {
@@ -11047,6 +10683,13 @@
       "severity": "error"
     },
     {
+      "column": 31,
+      "path": "ledfx/nowplaying/providers/smtc.py",
+      "name": "implicit-any-attribute",
+      "concise_description": "This expression is implicitly inferred to be `Any | None`. Please provide an explicit type annotation.",
+      "severity": "error"
+    },
+    {
       "column": 28,
       "path": "ledfx/nowplaying/providers/smtc.py",
       "name": "implicit-any-attribute",
@@ -11071,13 +10714,6 @@
       "column": 44,
       "path": "ledfx/nowplaying/providers/smtc.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`_on_session_changed` is missing an annotation for parameter `args`",
-      "severity": "error"
-    },
-    {
-      "column": 44,
-      "path": "ledfx/nowplaying/providers/smtc.py",
-      "name": "implicit-any-parameter",
       "concise_description": "`_on_media_properties_changed` is missing an annotation for parameter `session`",
       "severity": "error"
     },
@@ -11093,6 +10729,13 @@
       "path": "ledfx/nowplaying/providers/smtc.py",
       "name": "implicit-any-parameter",
       "concise_description": "`_attach_to_session` is missing an annotation for parameter `session`",
+      "severity": "error"
+    },
+    {
+      "column": 40,
+      "path": "ledfx/nowplaying/providers/smtc.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`_read_thumbnail_blocking` is missing an annotation for parameter `props`",
       "severity": "error"
     },
     {
@@ -11369,6 +11012,20 @@
       "severity": "error"
     },
     {
+      "column": 35,
+      "path": "ledfx/playlists.py",
+      "name": "implicit-any-type-argument",
+      "concise_description": "Cannot determine the type parameter `_KT` for generic class `dict[_KT, _VT]`",
+      "severity": "error"
+    },
+    {
+      "column": 35,
+      "path": "ledfx/playlists.py",
+      "name": "implicit-any-type-argument",
+      "concise_description": "Cannot determine the type parameter `_VT` for generic class `dict[_KT, _VT]`",
+      "severity": "error"
+    },
+    {
       "column": 46,
       "path": "ledfx/playlists.py",
       "name": "bad-argument-type",
@@ -11380,20 +11037,6 @@
       "path": "ledfx/playlists.py",
       "name": "unsupported-operation",
       "concise_description": "`None` is not subscriptable",
-      "severity": "error"
-    },
-    {
-      "column": 58,
-      "path": "ledfx/playlists.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_KT` for generic class `dict[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
-      "column": 58,
-      "path": "ledfx/playlists.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_VT` for generic class `dict[_KT, _VT]`",
       "severity": "error"
     },
     {
@@ -11429,13 +11072,6 @@
       "path": "ledfx/scenes.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "ledfx/scenes.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`activate` is missing an annotation for parameter `scene_id`",
       "severity": "error"
     },
     {
@@ -11992,20 +11628,6 @@
       "severity": "error"
     },
     {
-      "column": 6,
-      "path": "ledfx/utilities/gradient_extraction.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_KT` for generic class `dict[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
-      "column": 6,
-      "path": "ledfx/utilities/gradient_extraction.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_VT` for generic class `dict[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
       "column": 22,
       "path": "ledfx/utilities/gradient_extraction.py",
       "name": "implicit-any-parameter",
@@ -12024,13 +11646,6 @@
       "path": "ledfx/utilities/security_utils.py",
       "name": "missing-override-decorator",
       "concise_description": "Class member `_ValidatedHTTPHandler.http_open` overrides a member in a parent class but is missing an `@override` decorator",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/utilities/security_utils.py",
-      "name": "missing-override-decorator",
-      "concise_description": "Class member `_ValidatedHTTPSHandler.https_open` overrides a member in a parent class but is missing an `@override` decorator",
       "severity": "error"
     },
     {
@@ -12055,87 +11670,10 @@
       "severity": "error"
     },
     {
-      "column": 23,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`import_or_install` is missing an annotation for parameter `package`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`async_fire_and_forget` is missing an annotation for parameter `coro`",
-      "severity": "error"
-    },
-    {
-      "column": 30,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`check_if_ip_is_broadcast` is missing an annotation for parameter `thisip`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`async_fire_and_return` is missing an annotation for parameter `coro`",
-      "severity": "error"
-    },
-    {
-      "column": 19,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_callback` is missing an annotation for parameter `future`",
-      "severity": "error"
-    },
-    {
-      "column": 20,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`async_callback` is missing an annotation for parameter `loop`",
-      "severity": "error"
-    },
-    {
-      "column": 26,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`async_callback` is missing an annotation for parameter `callback`",
-      "severity": "error"
-    },
-    {
       "column": 24,
       "path": "ledfx/utils.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `ip_address`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_wled_request` is missing an annotation for parameter `method`",
-      "severity": "error"
-    },
-    {
-      "column": 49,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_wled_request` is missing an annotation for parameter `endpoint`",
-      "severity": "error"
-    },
-    {
-      "column": 36,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`set_brightness` is missing an annotation for parameter `brightness`",
-      "severity": "error"
-    },
-    {
-      "column": 31,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`resolve_destination` is missing an annotation for parameter `loop`",
       "severity": "error"
     },
     {
@@ -12153,129 +11691,10 @@
       "severity": "error"
     },
     {
-      "column": 17,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`generate_id` is missing an annotation for parameter `name`",
-      "severity": "error"
-    },
-    {
       "column": 20,
       "path": "ledfx/utils.py",
       "name": "implicit-any-parameter",
       "concise_description": "`generate_title` is missing an annotation for parameter `id`",
-      "severity": "error"
-    },
-    {
-      "column": 19,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`is_gap_device` is missing an annotation for parameter `device`",
-      "severity": "error"
-    },
-    {
-      "column": 22,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`hasattr_explicit` is missing an annotation for parameter `cls`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`hasattr_explicit` is missing an annotation for parameter `attr`",
-      "severity": "error"
-    },
-    {
-      "column": 22,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`getattr_explicit` is missing an annotation for parameter `cls`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`getattr_explicit` is missing an annotation for parameter `attr`",
-      "severity": "error"
-    },
-    {
-      "column": 34,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`getattr_explicit` is missing an annotation for parameter `default`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_KT` for generic class `MutableMapping[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-type-argument",
-      "concise_description": "Cannot determine the type parameter `_VT` for generic class `MutableMapping[_KT, _VT]`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`get_all` is missing an annotation for parameter `merged`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__getitem__` is missing an annotation for parameter `key`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__delitem__` is missing an annotation for parameter `key`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__setitem__` is missing an annotation for parameter `key`",
-      "severity": "error"
-    },
-    {
-      "column": 32,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__setitem__` is missing an annotation for parameter `value`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`enqueue` is missing an annotation for parameter `record`",
-      "severity": "error"
-    },
-    {
-      "column": 13,
-      "path": "ledfx/utils.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `_QueueLike` has no attribute `get_nowait`",
       "severity": "error"
     },
     {
@@ -12293,20 +11712,6 @@
       "severity": "error"
     },
     {
-      "column": 22,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`schema` is missing an annotation for parameter `extended`",
-      "severity": "error"
-    },
-    {
-      "column": 36,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`validate_schema_keys` is missing an annotation for parameter `schema`",
-      "severity": "error"
-    },
-    {
       "column": 16,
       "path": "ledfx/utils.py",
       "name": "bad-return",
@@ -12318,13 +11723,6 @@
       "path": "ledfx/utils.py",
       "name": "bad-return",
       "concise_description": "Returned type `Any | None` is not assignable to declared return type `str`",
-      "severity": "error"
-    },
-    {
-      "column": 16,
-      "path": "ledfx/utils.py",
-      "name": "bad-return",
-      "concise_description": "Returned type `Any | None` is not assignable to declared return type `dict[Unknown, Unknown]`",
       "severity": "error"
     },
     {
@@ -12349,13 +11747,6 @@
       "severity": "error"
     },
     {
-      "column": 36,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `registry`",
-      "severity": "error"
-    },
-    {
       "column": 31,
       "path": "ledfx/utils.py",
       "name": "implicit-any-parameter",
@@ -12374,20 +11765,6 @@
       "path": "ledfx/utils.py",
       "name": "implicit-any-parameter",
       "concise_description": "`get_class` is missing an annotation for parameter `type`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`reload_module` is missing an annotation for parameter `name`",
-      "severity": "error"
-    },
-    {
-      "column": 22,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`reload` is missing an annotation for parameter `force`",
       "severity": "error"
     },
     {
@@ -12671,17 +12048,10 @@
       "severity": "error"
     },
     {
-      "column": 14,
+      "column": 9,
       "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`open_gif` is missing an annotation for parameter `gif_path`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`open_gif` is missing an annotation for parameter `force_refresh`",
+      "name": "missing-attribute",
+      "concise_description": "Object of class `ImageFile` has no attribute `n_frames`",
       "severity": "error"
     },
     {
@@ -12783,27 +12153,6 @@
       "severity": "error"
     },
     {
-      "column": 42,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`inject_missing_default_keys` is missing an annotation for parameter `defaults`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`generate_defaults` is missing an annotation for parameter `ledfx_presets`",
-      "severity": "error"
-    },
-    {
-      "column": 38,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`generate_defaults` is missing an annotation for parameter `ledfx_effects`",
-      "severity": "error"
-    },
-    {
       "column": 34,
       "path": "ledfx/utils.py",
       "name": "implicit-any-type-argument",
@@ -12829,20 +12178,6 @@
       "path": "ledfx/utils.py",
       "name": "implicit-any-type-argument",
       "concise_description": "Cannot determine the type parameter for generic class `Callable`",
-      "severity": "error"
-    },
-    {
-      "column": 19,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`is_snake_case` is missing an annotation for parameter `string`",
-      "severity": "error"
-    },
-    {
-      "column": 44,
-      "path": "ledfx/utils.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_get_attribute_if_update_succeeded` is missing an annotation for parameter `attribute`",
       "severity": "error"
     },
     {
@@ -12972,6 +12307,13 @@
       "severity": "error"
     },
     {
+      "column": 5,
+      "path": "ledfx/virtuals.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`segment_problem` is missing an annotation for parameter `devices`",
+      "severity": "error"
+    },
+    {
       "column": 22,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-attribute",
@@ -12997,13 +12339,6 @@
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
-      "severity": "error"
-    },
-    {
-      "column": 31,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `config`",
       "severity": "error"
     },
     {
@@ -13080,13 +12415,6 @@
       "column": 26,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`set_preset` is missing an annotation for parameter `preset_info`",
-      "severity": "error"
-    },
-    {
-      "column": 26,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
       "concise_description": "`set_effect` is missing an annotation for parameter `effect`",
       "severity": "error"
     },
@@ -13105,27 +12433,6 @@
       "severity": "error"
     },
     {
-      "column": 31,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`set_calibration` is missing an annotation for parameter `calibration`",
-      "severity": "error"
-    },
-    {
-      "column": 36,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`set_highlight` is missing an annotation for parameter `device_id`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `_render`",
-      "severity": "error"
-    },
-    {
       "column": 21,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
@@ -13137,6 +12444,13 @@
       "path": "ledfx/virtuals.py",
       "name": "unbound-name",
       "concise_description": "`flush_start` may be uninitialized",
+      "severity": "error"
+    },
+    {
+      "column": 33,
+      "path": "ledfx/virtuals.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`_flush_by_segment` is missing an annotation for parameter `pixels`",
       "severity": "error"
     },
     {
@@ -13196,41 +12510,6 @@
       "severity": "error"
     },
     {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `virtual_cfg`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `virtual_cfg`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `virtual_cfg`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `virtual_cfg`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `virtual_cfg`",
-      "severity": "error"
-    },
-    {
       "column": 34,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
@@ -13238,17 +12517,10 @@
       "severity": "error"
     },
     {
-      "column": 16,
+      "column": 20,
       "path": "ledfx/virtuals.py",
-      "name": "bad-return",
-      "concise_description": "Returned type `Any | None` is not assignable to declared return type `dict[Unknown, Unknown]`",
-      "severity": "error"
-    },
-    {
-      "column": 22,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`config` is missing an annotation for parameter `new_config`",
+      "name": "implicit-any-empty-container",
+      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
       "severity": "error"
     },
     {
@@ -13273,52 +12545,10 @@
       "severity": "error"
     },
     {
-      "column": 23,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__new__` is missing an annotation for parameter `args`",
-      "severity": "error"
-    },
-    {
-      "column": 31,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__new__` is missing an annotation for parameter `kwargs`",
-      "severity": "error"
-    },
-    {
       "column": 24,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
       "concise_description": "`__init__` is missing an annotation for parameter `ledfx`",
-      "severity": "error"
-    },
-    {
-      "column": 33,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`cleanup_effects` is missing an annotation for parameter `e`",
-      "severity": "error"
-    },
-    {
-      "column": 34,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`create_from_config` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 42,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`create_from_config` is missing an annotation for parameter `pause_all`",
-      "severity": "error"
-    },
-    {
-      "column": 22,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`create` is missing an annotation for parameter `id`",
       "severity": "error"
     },
     {
@@ -13343,20 +12573,6 @@
       "severity": "error"
     },
     {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `is_device`",
-      "severity": "error"
-    },
-    {
-      "column": 9,
-      "path": "ledfx/virtuals.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `Virtual` has no attribute `auto_generated`",
-      "severity": "error"
-    },
-    {
       "column": 23,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
@@ -13364,24 +12580,10 @@
       "severity": "error"
     },
     {
-      "column": 20,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-empty-container",
-      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
-      "severity": "error"
-    },
-    {
-      "column": 20,
-      "path": "ledfx/virtuals.py",
-      "name": "implicit-any-empty-container",
-      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
-      "severity": "error"
-    },
-    {
       "column": 5,
       "path": "ledfx/virtuals.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`apply_config_to_active_effects` is missing an annotation for parameter `virtuals`",
+      "concise_description": "`_apply_to_running_effects` is missing an annotation for parameter `virtuals`",
       "severity": "error"
     },
     {
@@ -14134,13 +13336,6 @@
       "severity": "error"
     },
     {
-      "column": 19,
-      "path": "tests/test_api_get_gif_frames.py",
-      "name": "implicit-any-empty-container",
-      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
-      "severity": "error"
-    },
-    {
       "column": 39,
       "path": "tests/test_api_get_gif_frames.py",
       "name": "implicit-any-parameter",
@@ -14729,6 +13924,27 @@
       "severity": "error"
     },
     {
+      "column": 15,
+      "path": "tests/test_assets.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_save_makes_the_asset_durable` is missing an annotation for parameter `temp_config_dir`",
+      "severity": "error"
+    },
+    {
+      "column": 32,
+      "path": "tests/test_assets.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_save_makes_the_asset_durable` is missing an annotation for parameter `sample_png_data`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "tests/test_assets.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_save_makes_the_asset_durable` is missing an annotation for parameter `monkeypatch`",
+      "severity": "error"
+    },
+    {
       "column": 37,
       "path": "tests/test_assets.py",
       "name": "implicit-any-parameter",
@@ -14782,20 +13998,6 @@
       "path": "tests/test_assets.py",
       "name": "no-matching-overload",
       "concise_description": "No matching overload found for function `posixpath.dirname` called with arguments: (str | None)",
-      "severity": "error"
-    },
-    {
-      "column": 55,
-      "path": "tests/test_assets.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_save_overwrite_rejected_by_default` is missing an annotation for parameter `temp_config_dir`",
-      "severity": "error"
-    },
-    {
-      "column": 36,
-      "path": "tests/test_assets.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `lower`",
       "severity": "error"
     },
     {
@@ -15401,13 +14603,6 @@
       "severity": "error"
     },
     {
-      "column": 72,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_resolve_name_found_at_different_index` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
       "column": 58,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
@@ -15457,13 +14652,6 @@
       "severity": "error"
     },
     {
-      "column": 73,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_resolve_saved_index_invalid_name_found` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
       "column": 15,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
@@ -15482,13 +14670,6 @@
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_resolve_index_valid_but_wrong_device` is missing an annotation for parameter `mock_devices`",
-      "severity": "error"
-    },
-    {
-      "column": 71,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_resolve_index_valid_but_wrong_device` is missing an annotation for parameter `mock_save`",
       "severity": "error"
     },
     {
@@ -15555,13 +14736,6 @@
       "severity": "error"
     },
     {
-      "column": 74,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_legacy_upgrade_second_startup_uses_name` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
       "column": 52,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
@@ -15618,13 +14792,6 @@
       "severity": "error"
     },
     {
-      "column": 55,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_api_put_device_change_replaces_stale_name` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
       "column": 68,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
@@ -15653,31 +14820,10 @@
       "severity": "error"
     },
     {
-      "column": 53,
+      "column": 56,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_update_device_config_writes_name` is missing an annotation for parameter `mock_devices`",
-      "severity": "error"
-    },
-    {
-      "column": 67,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_update_device_config_writes_name` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
-      "column": 15,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_update_device_config_clears_name_for_invalid` is missing an annotation for parameter `mock_devices`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_update_device_config_clears_name_for_invalid` is missing an annotation for parameter `mock_save`",
+      "concise_description": "`test_update_device_config_preserves_name` is missing an annotation for parameter `mock_devices`",
       "severity": "error"
     },
     {
@@ -15688,13 +14834,6 @@
       "severity": "error"
     },
     {
-      "column": 69,
-      "path": "tests/test_audio_device_persistence.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_update_device_config_saves_to_disk` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
       "column": 59,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
@@ -15702,31 +14841,143 @@
       "severity": "error"
     },
     {
-      "column": 50,
+      "column": 59,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_hotplug_recovery_updates_name` is missing an annotation for parameter `mock_default`",
+      "concise_description": "`test_hotplug_recovery_updates_runtime_index` is missing an annotation for parameter `mock_default`",
       "severity": "error"
     },
     {
-      "column": 64,
+      "column": 73,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_hotplug_recovery_updates_name` is missing an annotation for parameter `mock_devices`",
+      "concise_description": "`test_hotplug_recovery_updates_runtime_index` is missing an annotation for parameter `mock_devices`",
       "severity": "error"
     },
     {
-      "column": 15,
+      "column": 57,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_hotplug_device_removed_uses_fallback` is missing an annotation for parameter `mock_default`",
       "severity": "error"
     },
     {
-      "column": 29,
+      "column": 71,
       "path": "tests/test_audio_device_persistence.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_hotplug_device_removed_uses_fallback` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 72,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_preferred_device_returning_at_new_index_is_resolved` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_explicit_index_update_replaces_preference` is missing an annotation for parameter `mock_default`",
+      "severity": "error"
+    },
+    {
+      "column": 29,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_explicit_index_update_replaces_preference` is missing an annotation for parameter `mock_valid`",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_explicit_index_update_replaces_preference` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_activate_does_not_open_physical_device_for_missing_sendspin` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 29,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_activate_does_not_open_physical_device_for_missing_sendspin` is missing an annotation for parameter `mock_hostapis`",
+      "severity": "error"
+    },
+    {
+      "column": 44,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_activate_does_not_open_physical_device_for_missing_sendspin` is missing an annotation for parameter `mock_valid`",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_activate_does_not_open_physical_device_for_missing_sendspin` is missing an annotation for parameter `mock_by_name`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_startup_fallback_keeps_name_then_resolves_returning_device` is missing an annotation for parameter `mock_default`",
+      "severity": "error"
+    },
+    {
+      "column": 29,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_startup_fallback_keeps_name_then_resolves_returning_device` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_preference_survives_multiple_disconnect_cycles` is missing an annotation for parameter `mock_default`",
+      "severity": "error"
+    },
+    {
+      "column": 29,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_preference_survives_multiple_disconnect_cycles` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_runtime_index_validation_preserves_preferred_name` is missing an annotation for parameter `mock_default`",
+      "severity": "error"
+    },
+    {
+      "column": 29,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_runtime_index_validation_preserves_preferred_name` is missing an annotation for parameter `mock_valid`",
+      "severity": "error"
+    },
+    {
+      "column": 41,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_runtime_index_validation_preserves_preferred_name` is missing an annotation for parameter `mock_devices`",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "path": "tests/test_audio_device_persistence.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_runtime_index_validation_preserves_preferred_name` is missing an annotation for parameter `mock_keep_active`",
       "severity": "error"
     },
     {
@@ -16682,13 +15933,6 @@
       "severity": "error"
     },
     {
-      "column": 34,
-      "path": "tests/test_now_playing_mpris.py",
-      "name": "bad-assignment",
-      "concise_description": "`(name: Unknown) -> Coroutine[Unknown, Unknown, Literal['Paused', 'Playing']]` is not assignable to attribute `_get_playback_status` with type `(player_bus_name: Unknown) -> Coroutine[Unknown, Unknown, Any | None]`",
-      "severity": "error"
-    },
-    {
       "column": 72,
       "path": "tests/test_now_playing_musicbrainz.py",
       "name": "implicit-any-type-argument",
@@ -16714,20 +15958,6 @@
       "path": "tests/test_now_playing_musicbrainz.py",
       "name": "implicit-any-empty-container",
       "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
-      "severity": "error"
-    },
-    {
-      "column": 31,
-      "path": "tests/test_now_playing_musicbrainz.py",
-      "name": "bad-assignment",
-      "concise_description": "`(*_args: str | None) -> list[str]` is not assignable to attribute `_build_queries` with type `(artist: str, title: str, album: str | None) -> list[str]`",
-      "severity": "error"
-    },
-    {
-      "column": 35,
-      "path": "tests/test_now_playing_musicbrainz.py",
-      "name": "bad-assignment",
-      "concise_description": "`(_query: Unknown) -> Coroutine[Unknown, Unknown, list[dict[str, Unknown]]]` is not assignable to attribute `_search_recordings` with type `(query: str) -> Coroutine[Unknown, Unknown, list[dict[Unknown, Unknown]]]`",
       "severity": "error"
     },
     {
@@ -16875,6 +16105,48 @@
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_download_failure_returns_false` is missing an annotation for parameter `service`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_same_bytes_restore_edited_asset` is missing an annotation for parameter `service`",
+      "severity": "error"
+    },
+    {
+      "column": 24,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_same_bytes_restore_edited_asset` is missing an annotation for parameter `ledfx`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_only_published_art_is_visible_and_invalidates_thumbnails` is missing an annotation for parameter `service`",
+      "severity": "error"
+    },
+    {
+      "column": 24,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_only_published_art_is_visible_and_invalidates_thumbnails` is missing an annotation for parameter `ledfx`",
+      "severity": "error"
+    },
+    {
+      "column": 43,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_same_bytes_changed_url` is missing an annotation for parameter `service`",
+      "severity": "error"
+    },
+    {
+      "column": 52,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_same_bytes_changed_url` is missing an annotation for parameter `ledfx`",
       "severity": "error"
     },
     {
@@ -17095,45 +16367,17 @@
       "severity": "error"
     },
     {
-      "column": 24,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_make_mock_schema` is missing an annotation for parameter `keys`",
-      "severity": "error"
-    },
-    {
-      "column": 54,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_make_mock_effect` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_make_mock_virtual` is missing an annotation for parameter `vid`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`_make_mock_virtual` is missing an annotation for parameter `effect`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `config_dir`",
-      "severity": "error"
-    },
-    {
       "column": 25,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
       "concise_description": "`ledfx_with_virtuals` is missing an annotation for parameter `tmp_path`",
+      "severity": "error"
+    },
+    {
+      "column": 35,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`ledfx_with_virtuals` is missing an annotation for parameter `monkeypatch`",
       "severity": "error"
     },
     {
@@ -17179,17 +16423,24 @@
       "severity": "error"
     },
     {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_effect_updates_are_marked_automated` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_effect_updates_are_marked_automated` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
       "column": 45,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_no_gradient_returns_zero` is missing an annotation for parameter `service_v`",
-      "severity": "error"
-    },
-    {
-      "column": 55,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_no_virtuals_attribute_returns_zero` is missing an annotation for parameter `service`",
       "severity": "error"
     },
     {
@@ -17218,13 +16469,6 @@
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_applies_to_multiple_virtuals` is missing an annotation for parameter `ledfx_with_virtuals`",
-      "severity": "error"
-    },
-    {
-      "column": 39,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_skips_dummy_effect` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
@@ -17277,24 +16521,31 @@
       "severity": "error"
     },
     {
-      "column": 51,
+      "column": 55,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_hidden_keys_skipped` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "concise_description": "`test_unknown_configured_ids_are_dropped` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 66,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_unknown_configured_ids_are_dropped` is missing an annotation for parameter `ledfx_with_virtuals`",
       "severity": "error"
     },
     {
       "column": 15,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_effect_without_gradient_in_schema_gets_colors_only` is missing an annotation for parameter `service_v`",
+      "concise_description": "`test_unknown_ids_do_not_stop_the_known_ones` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
       "column": 26,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_effect_without_gradient_in_schema_gets_colors_only` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "concise_description": "`test_unknown_ids_do_not_stop_the_known_ones` is missing an annotation for parameter `ledfx_with_virtuals`",
       "severity": "error"
     },
     {
@@ -17323,6 +16574,139 @@
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_no_config_save_when_nothing_updated` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `mode`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_bad_gradient_is_logged_not_raised` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_bad_gradient_is_logged_not_raised` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_bad_gradient_is_logged_not_raised` is missing an annotation for parameter `caplog`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_raising_effect_is_logged_not_raised` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_raising_effect_is_logged_not_raised` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_raising_effect_is_logged_not_raised` is missing an annotation for parameter `monkeypatch`",
+      "severity": "error"
+    },
+    {
+      "column": 60,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_raising_effect_is_logged_not_raised` is missing an annotation for parameter `caplog`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_legacy_pick_visible_until_next_global_write` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_legacy_pick_visible_until_next_global_write` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_pending_gradient_rechecks_effect` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_pending_gradient_rechecks_effect` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_pending_gradient_rechecks_effect` is missing an annotation for parameter `change`",
+      "severity": "error"
+    },
+    {
+      "column": 24,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`intervene` is missing an annotation for parameter `args`",
+      "severity": "error"
+    },
+    {
+      "column": 32,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`intervene` is missing an annotation for parameter `kwargs`",
+      "severity": "error"
+    },
+    {
+      "column": 53,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_picker_preserves_manual_gradient` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 64,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_picker_preserves_manual_gradient` is missing an annotation for parameter `ledfx_with_virtuals`",
       "severity": "error"
     },
     {
@@ -17511,34 +16895,6 @@
       "column": 29,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`create` is missing an annotation for parameter `type`",
-      "severity": "error"
-    },
-    {
-      "column": 35,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`create` is missing an annotation for parameter `config`",
-      "severity": "error"
-    },
-    {
-      "column": 24,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`__init__` is missing an annotation for parameter `config_dir`",
-      "severity": "error"
-    },
-    {
-      "column": 21,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`ledfx_album_art` is missing an annotation for parameter `tmp_path`",
-      "severity": "error"
-    },
-    {
-      "column": 29,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
       "concise_description": "`_set_artwork_on_service` is missing an annotation for parameter `svc`",
       "severity": "error"
     },
@@ -17550,234 +16906,353 @@
       "severity": "error"
     },
     {
-      "column": 42,
+      "column": 20,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_disabled_returns_zero` is missing an annotation for parameter `service_aa`",
+      "concise_description": "`set_effect_spy` is missing an annotation for parameter `ledfx_with_virtuals`",
       "severity": "error"
     },
     {
-      "column": 54,
+      "column": 41,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_disabled_returns_zero` is missing an annotation for parameter `ledfx_album_art`",
+      "concise_description": "`set_effect_spy` is missing an annotation for parameter `monkeypatch`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_effect_set_is_marked_automated` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_effect_set_is_marked_automated` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 42,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_disabled_returns_zero` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 53,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_disabled_returns_zero` is missing an annotation for parameter `ledfx_with_virtuals`",
       "severity": "error"
     },
     {
       "column": 51,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_empty_virtual_ids_returns_zero` is missing an annotation for parameter `service_aa`",
+      "concise_description": "`test_empty_virtual_ids_returns_zero` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 62,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_empty_virtual_ids_returns_zero` is missing an annotation for parameter `ledfx_with_virtuals`",
       "severity": "error"
     },
     {
       "column": 44,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_no_artwork_returns_zero` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 56,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_no_artwork_returns_zero` is missing an annotation for parameter `ledfx_album_art`",
+      "concise_description": "`test_no_artwork_returns_zero` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
       "column": 46,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_no_cache_key_returns_zero` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 58,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_no_cache_key_returns_zero` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 59,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_no_virtuals_attr_returns_zero` is missing an annotation for parameter `ledfx`",
+      "concise_description": "`test_no_cache_key_returns_zero` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
       "column": 49,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_no_effects_attr_returns_zero` is missing an annotation for parameter `service_v`",
+      "concise_description": "`test_temporary_mode_uses_fallback` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
       "column": 60,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_no_effects_attr_returns_zero` is missing an annotation for parameter `ledfx_with_virtuals`",
-      "severity": "error"
-    },
-    {
-      "column": 49,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_temporary_mode_uses_fallback` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 61,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_temporary_mode_uses_fallback` is missing an annotation for parameter `ledfx_album_art`",
+      "concise_description": "`test_temporary_mode_uses_fallback` is missing an annotation for parameter `set_effect_spy`",
       "severity": "error"
     },
     {
       "column": 47,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_permanent_mode_no_fallback` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 59,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_permanent_mode_no_fallback` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 55,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_image_source_config_uses_cache_key` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 67,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_image_source_config_uses_cache_key` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 49,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_created_effect_type_is_image` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 61,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_created_effect_type_is_image` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 46,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_multiple_virtuals_updated` is missing an annotation for parameter `service_aa`",
+      "concise_description": "`test_permanent_mode_no_fallback` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
       "column": 58,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_multiple_virtuals_updated` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 44,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_missing_virtual_skipped` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 56,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_missing_virtual_skipped` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 56,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_effect_creation_error_skips_virtual` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 68,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_effect_creation_error_skips_virtual` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 51,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_set_effect_error_skips_virtual` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 48,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_called_on_set_artwork_bytes` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 60,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_called_on_set_artwork_bytes` is missing an annotation for parameter `ledfx_album_art`",
-      "severity": "error"
-    },
-    {
-      "column": 46,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_called_on_set_artwork_url` is missing an annotation for parameter `service_aa`",
-      "severity": "error"
-    },
-    {
-      "column": 58,
-      "path": "tests/test_now_playing_service.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_called_on_set_artwork_url` is missing an annotation for parameter `ledfx_album_art`",
+      "concise_description": "`test_permanent_mode_no_fallback` is missing an annotation for parameter `set_effect_spy`",
       "severity": "error"
     },
     {
       "column": 45,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_not_called_when_disabled` is missing an annotation for parameter `service_aa`",
+      "concise_description": "`test_goes_through_the_manager` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
-      "column": 57,
+      "column": 56,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_not_called_when_disabled` is missing an annotation for parameter `ledfx_album_art`",
+      "concise_description": "`test_goes_through_the_manager` is missing an annotation for parameter `set_effect_spy`",
       "severity": "error"
     },
     {
-      "column": 54,
+      "column": 55,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_not_called_when_virtual_ids_empty` is missing an annotation for parameter `service_aa`",
+      "concise_description": "`test_image_source_config_uses_cache_key` is missing an annotation for parameter `service_v`",
       "severity": "error"
     },
     {
       "column": 66,
       "path": "tests/test_now_playing_service.py",
       "name": "implicit-any-parameter",
-      "concise_description": "`test_not_called_when_virtual_ids_empty` is missing an annotation for parameter `ledfx_album_art`",
+      "concise_description": "`test_image_source_config_uses_cache_key` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_multiple_virtuals_updated` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 57,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_multiple_virtuals_updated` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 44,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_missing_virtual_skipped` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_missing_virtual_skipped` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_refusing_virtual_leaks_no_effect` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 66,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_refusing_virtual_leaks_no_effect` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 67,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_an_unexpected_error_skips_only_that_virtual` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_an_unexpected_error_skips_only_that_virtual` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_an_unexpected_error_skips_only_that_virtual` is missing an annotation for parameter `monkeypatch`",
+      "severity": "error"
+    },
+    {
+      "column": 60,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_an_unexpected_error_skips_only_that_virtual` is missing an annotation for parameter `caplog`",
+      "severity": "error"
+    },
+    {
+      "column": 15,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_starts_texter_through_the_manager` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_starts_texter_through_the_manager` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_starts_texter_through_the_manager` is missing an annotation for parameter `set_effect_spy`",
+      "severity": "error"
+    },
+    {
+      "column": 47,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_permanent_mode_no_fallback` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 58,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_permanent_mode_no_fallback` is missing an annotation for parameter `set_effect_spy`",
+      "severity": "error"
+    },
+    {
+      "column": 55,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_refusing_virtual_leaks_no_effect` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 66,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_a_refusing_virtual_leaks_no_effect` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 67,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_safe_mode_changes_and_saves_nothing` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 26,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`_set_bytes` is missing an annotation for parameter `svc`",
+      "severity": "error"
+    },
+    {
+      "column": 48,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_called_on_set_artwork_bytes` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 59,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_called_on_set_artwork_bytes` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 46,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_called_on_set_artwork_url` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 57,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_called_on_set_artwork_url` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 45,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_not_called_when_disabled` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 56,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_not_called_when_disabled` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 54,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_not_called_when_virtual_ids_empty` is missing an annotation for parameter `service_v`",
+      "severity": "error"
+    },
+    {
+      "column": 65,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_not_called_when_virtual_ids_empty` is missing an annotation for parameter `ledfx_with_virtuals`",
+      "severity": "error"
+    },
+    {
+      "column": 49,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_timestamp_anchored_to_sample` is missing an annotation for parameter `service`",
+      "severity": "error"
+    },
+    {
+      "column": 58,
+      "path": "tests/test_now_playing_service.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_timestamp_anchored_to_sample` is missing an annotation for parameter `ledfx`",
       "severity": "error"
     },
     {
@@ -18250,6 +17725,13 @@
       "severity": "error"
     },
     {
+      "column": 60,
+      "path": "tests/test_now_playing_smtc.py",
+      "name": "implicit-any-parameter",
+      "concise_description": "`test_read_timing_advances_only_while_playing` is missing an annotation for parameter `provider`",
+      "severity": "error"
+    },
+    {
       "column": 18,
       "path": "tests/test_origin_policy.py",
       "name": "implicit-any-parameter",
@@ -18394,13 +17876,6 @@
       "path": "tests/test_origin_policy.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_websocket_allowed` is missing an annotation for parameter `origin`",
-      "severity": "error"
-    },
-    {
-      "column": 49,
-      "path": "tests/test_origin_policy.py",
-      "name": "implicit-any-empty-container",
-      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
       "severity": "error"
     },
     {
@@ -18712,13 +18187,6 @@
       "severity": "error"
     },
     {
-      "column": 36,
-      "path": "tests/test_scenes_action_field.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`update_effect_config` is missing an annotation for parameter `effect`",
-      "severity": "error"
-    },
-    {
       "column": 24,
       "path": "tests/test_scenes_action_field.py",
       "name": "implicit-any-parameter",
@@ -18800,20 +18268,6 @@
       "path": "tests/test_scenes_action_field.py",
       "name": "implicit-any-parameter",
       "concise_description": "`_build_scenes_manager` is missing an annotation for parameter `presets`",
-      "severity": "error"
-    },
-    {
-      "column": 36,
-      "path": "tests/test_scenes_action_field.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_action_stop_clears_effect` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
-      "column": 52,
-      "path": "tests/test_scenes_action_field.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_action_forceblack_sets_black_single_color` is missing an annotation for parameter `mock_save`",
       "severity": "error"
     },
     {
@@ -18901,13 +18355,6 @@
       "severity": "error"
     },
     {
-      "column": 52,
-      "path": "tests/test_scenes_action_field.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_action_activate_missing_config_and_preset` is missing an annotation for parameter `mock_save`",
-      "severity": "error"
-    },
-    {
       "column": 12,
       "path": "tests/test_scenes_action_field.py",
       "name": "missing-attribute",
@@ -18957,7 +18404,7 @@
       "severity": "error"
     },
     {
-      "column": 27,
+      "column": 23,
       "path": "tests/test_scenes_api_integration.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `decode`",
@@ -18971,7 +18418,7 @@
       "severity": "error"
     },
     {
-      "column": 27,
+      "column": 23,
       "path": "tests/test_scenes_api_integration.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `decode`",
@@ -18985,7 +18432,14 @@
       "severity": "error"
     },
     {
-      "column": 27,
+      "column": 23,
+      "path": "tests/test_scenes_api_integration.py",
+      "name": "missing-attribute",
+      "concise_description": "Object of class `NoneType` has no attribute `decode`",
+      "severity": "error"
+    },
+    {
+      "column": 23,
       "path": "tests/test_scenes_api_integration.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `decode`",
@@ -19006,7 +18460,7 @@
       "severity": "error"
     },
     {
-      "column": 27,
+      "column": 23,
       "path": "tests/test_scenes_api_integration.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `decode`",
@@ -19020,21 +18474,14 @@
       "severity": "error"
     },
     {
-      "column": 27,
+      "column": 23,
       "path": "tests/test_scenes_api_integration.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `decode`",
       "severity": "error"
     },
     {
-      "column": 27,
-      "path": "tests/test_scenes_api_integration.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `decode`",
-      "severity": "error"
-    },
-    {
-      "column": 27,
+      "column": 23,
       "path": "tests/test_scenes_api_integration.py",
       "name": "missing-attribute",
       "concise_description": "Object of class `NoneType` has no attribute `decode`",
@@ -19132,20 +18579,6 @@
       "severity": "error"
     },
     {
-      "column": 21,
-      "path": "tests/test_scenes_id.py",
-      "name": "implicit-any-empty-container",
-      "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
-      "severity": "error"
-    },
-    {
-      "column": 23,
-      "path": "tests/test_scenes_id.py",
-      "name": "missing-attribute",
-      "concise_description": "Object of class `NoneType` has no attribute `decode`",
-      "severity": "error"
-    },
-    {
       "column": 48,
       "path": "tests/test_ssrf_guard.py",
       "name": "bad-index",
@@ -19178,13 +18611,6 @@
       "path": "tests/test_startup_playlist.py",
       "name": "implicit-any-parameter",
       "concise_description": "`test_startup_playlist_warns_when_not_found` is missing an annotation for parameter `core`",
-      "severity": "error"
-    },
-    {
-      "column": 62,
-      "path": "tests/test_startup_playlist.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_creates_playlist_manager_if_missing` is missing an annotation for parameter `core`",
       "severity": "error"
     },
     {
@@ -19685,13 +19111,6 @@
       "severity": "error"
     },
     {
-      "column": 51,
-      "path": "tests/test_websocket_clients.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_name_exists_exclude_self` is missing an annotation for parameter `websocket_connection`",
-      "severity": "error"
-    },
-    {
       "column": 48,
       "path": "tests/test_websocket_clients.py",
       "name": "implicit-any-parameter",
@@ -19976,13 +19395,6 @@
       "path": "tests/test_websocket_clients.py",
       "name": "implicit-any-empty-container",
       "concise_description": "Cannot infer type of empty container; it will be treated as containing `Any`",
-      "severity": "error"
-    },
-    {
-      "column": 54,
-      "path": "tests/test_websocket_clients.py",
-      "name": "implicit-any-parameter",
-      "concise_description": "`test_concurrent_metadata_updates` is missing an annotation for parameter `mock_ledfx`",
       "severity": "error"
     }
   ]
