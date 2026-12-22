@@ -204,6 +204,14 @@ missing-import = "ignore"
 # Keep Any from bypassing the strict checker; use object or a concrete type.
 explicit-any = "error"
 
+# A test asserts a value, calls what changes it, and asserts the new one. Pyrefly
+# keeps the first value across the call, and calls the second assert always false.
+[[tool.pyrefly.sub-config]]
+matches = "tests/**"
+
+[tool.pyrefly.sub-config.errors]
+unnecessary-comparison = "ignore"
+
 
 [tool.release-ci]
 github-distributions = false
