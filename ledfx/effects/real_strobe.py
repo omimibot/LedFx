@@ -124,10 +124,6 @@ class Strobe(AudioReactiveEffect, GradientEffect):
     def render(self):
         pixels = np.copy(self.bass_strobe_overlay)
 
-        # Sometimes we lose the queue? No idea why. This should ensure it doesn't happen
-        if self.onsets_queue is None:
-            self.onsets_queue = queue.Queue()
-
         if not self.onsets_queue.empty():
             self.onsets_queue.get()
             strobe_width = min(self.strobe_width, self.pixel_count)
