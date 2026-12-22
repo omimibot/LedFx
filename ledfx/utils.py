@@ -711,21 +711,20 @@ class RegistryLoader(Generic[RegistryObject]):
         with suppress(ValidationError):
             return model.model_validate(raw)
         path = path or f"{self._cls.__name__.lower()}s.{id}.config"
-        repairs = 0
+        repaired: list[str] = []
 
-        def counted(record_path: str, value: object, errors: list[str]) -> None:
-            nonlocal repairs
-            repairs += 1
+        def noted(record_path: str, value: object, errors: list[str]) -> None:
+            repaired.append(record_path)
             quarantine(record_path, value, errors)
 
-        config = lenient_validate(model, raw, path, counted)
+        config = lenient_validate(model, raw, path, noted)
         if config is None:
             _LOGGER.warning(
                 "Skipping %s %s: its config is unusable.",
                 type,
                 stored_name_and_id(raw, id),
             )
-        elif repairs and entry is not None:
+        elif repaired and entry is not None:
             if self._ledfx.config_store.quarantine_failed:
                 # The dropped values exist only in config.json; keep it as is.
                 _LOGGER.error(
