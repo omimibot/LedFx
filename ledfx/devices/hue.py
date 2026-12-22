@@ -192,7 +192,7 @@ class HueOutput:
             raise TypeError("Hue frames must be numpy arrays")
         try:
             self.sender.send(frame)
-        except (OSError, ConnectionError, TimeoutError):
+        except OSError:
             # Native errors can carry credentials: never interpolate them.
             raise OutputLost("Hue stream failed") from None
 
@@ -643,7 +643,7 @@ class HueDevice(NetworkedDevice[HueOutput]):
         except ValueError as problem:
             # Messages written here, with no credential in them.
             raise OutputUnsupported(str(problem)) from None
-        except (OSError, ConnectionError, TimeoutError, TypeError):
+        except (OSError, TypeError):
             # Also a reply of a shape Hue cannot use (_object, _items).
             raise OutputNotReady("Hue bridge did not answer its discovery") from None
         with self.device_lock:
@@ -733,7 +733,7 @@ class HueDevice(NetworkedDevice[HueOutput]):
             raise OutputNotReady(
                 str(busy), told="Another app streams to the Hue bridge"
             ) from None
-        except (OSError, ConnectionError, TimeoutError):
+        except OSError:
             await self._stop_session(lease, sender)
             # Native and HTTPS errors can carry credentials.
             raise OutputNotReady("Hue bridge did not start streaming") from None
@@ -769,7 +769,7 @@ class HueDevice(NetworkedDevice[HueOutput]):
             await asyncio.sleep(0.1)
             try:
                 await self._run_blocking(output.sender.service)
-            except (OSError, ConnectionError, TimeoutError):
+            except OSError:
                 self._supervisor.report_lost(output, "Hue stream failed")
                 return
             except Exception:
