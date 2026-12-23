@@ -10,7 +10,7 @@ from aiohttp import web, web_app
 from ledfx.api import RestApi
 from ledfx.api.origin_policy import origin_middleware
 from ledfx.api.v2 import mount_v2
-from ledfx.web_pages import add_web_pages
+from ledfx.web_page import add_web_page
 
 try:
     base_path = sys._MEIPASS
@@ -65,7 +65,7 @@ class HttpServer:
 
     def register_routes(self):
         self.api.register_routes(self.app)
-        add_web_pages(self.app)
+        add_web_page(self.app)
 
     async def start(self, ssl_certs=None):
         # v2 binds its routes here, not in __init__: the plugin registries
