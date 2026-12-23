@@ -1,5 +1,9 @@
 # Frontend
 
+```{note}
+LedFx's own web page has no visualiser since LedFx 3.0.0, and sends this effect nothing: the light stays dark. The effect is for another client that sends its picture, such as [LedFx-Frontend-v2](https://github.com/YeonV/LedFx-Frontend-v2), the page of LedFx 2. What follows describes that one.
+```
+
 ## Overview
 
 Frontend is a **matrix passthrough effect** that displays pixel data captured directly from the LedFx frontend BG Visualiser onto an LED matrix.
